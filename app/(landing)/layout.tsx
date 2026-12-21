@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "../globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://fieldsofmistria.blog"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://fieldsofmistria.blog"),
   title: "Fields of Mistria Wiki — Guides, Farming, Romance",
   description:
     "Plan your first farm, meet villagers and find guides to relationships, gameplay and the 1.0 release of Fields of Mistria.",

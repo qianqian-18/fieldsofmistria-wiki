@@ -1,6 +1,6 @@
 import { language } from "./i18n/ui";
 
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://fieldsofmistria.blog";
+export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://fieldsofmistria.blog";
 
 export function absoluteUrl(pathname: string) {
   return new URL(pathname, siteUrl).toString();
