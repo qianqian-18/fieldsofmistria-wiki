@@ -129,3 +129,23 @@ h1 { margin: 0; color: hsl(27 44% 26%); font-size: clamp(34px, 6vw, 61px); line-
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+
+.finder { margin: 1.5rem 0; }
+.finder label { display:inline-grid; gap:.3rem; margin:.5rem .75rem .5rem 0; max-width:100%; }
+.finder input,.finder select { min-width:0; padding:.55rem; border:1px solid #967551; border-radius:.35rem; background:#fffdf4; color:#362515; font:inherit; }
+.finder table { width:100%; border-collapse:collapse; text-align:left; overflow-wrap:anywhere; }
+.finder th,.finder td { padding:.6rem .35rem; border-bottom:1px solid #96755166; }
+.finder tbody tr:nth-child(odd) { background:#c9974320; }
+.guide-list a,.special-grid a { text-decoration:underline; text-underline-offset:.2em; }
+
+.roster {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem;margin:1rem 0}
+.roster article {border:1px solid #c4a776;background:#fff9ec;border-radius:12px;padding:1rem;color:#402d25;overflow-wrap:anywhere}
+.roster h3 {display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:0}
+.roster h3 span {border-radius:50%;padding:.55rem;background:#35634d;color:white;font-size:1rem}
+.roster dl {margin:1rem 0 0}
+.roster dl div {display:grid;grid-template-columns:40% 1fr;border-top:1px solid #e1d7c7;padding:.5rem 0;gap:6px}
+.roster dd {margin:0;font-weight:bold}
+.roster small {display:block;font-size:.83rem;color:#68584c;font-weight:400}
+.roster dl div:nth-child(3) dt {color:#1a6444}
+.roster dl div:nth-child(4) dt {color:#9b392c}
+.wiki-content,.wiki-frame,.special-grid section {min-width:0;overflow-wrap:anywhere}

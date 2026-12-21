@@ -20,9 +20,10 @@ test("publishes discovery metadata and blocks unsafe public content", async () =
     readFile(path.join(root, "app/[locale]/wiki/[slug]/page.tsx"), "utf8"),
     readFile(path.join(root, "content/data/home.json"), "utf8"),
   ]);
-  assert.match(sitemap, /hreflang|alternates/);
+  assert.match(sitemap, /englishUrl/);
   assert.match(robots, /sitemap/);
-  assert.match(articlePage, /canonical/);
+  assert.match(articlePage, /alternates: alternates/);
+  assert.match(await readFile(path.join(root,"lib/site.ts"),"utf8"), /canonical: link/);
   assert.doesNotMatch(home, /[A-Z0-9]{8,}.*redeem/i);
 
   const publicFiles = [

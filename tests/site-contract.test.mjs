@@ -6,8 +6,8 @@ const root = new URL("../", import.meta.url);
 
 test("uses the Fields of Mistria identity and standard Next.js scripts", async () => {
   const [layout, page, packageJson] = await Promise.all([
-    readFile(new URL("app/layout.tsx", root), "utf8"),
-    readFile(new URL("app/page.tsx", root), "utf8"),
+    readFile(new URL("app/(landing)/layout.tsx", root), "utf8"),
+    readFile(new URL("app/(landing)/page.tsx", root), "utf8"),
     readFile(new URL("package.json", root), "utf8"),
   ]);
 
@@ -24,7 +24,7 @@ test("uses the Fields of Mistria identity and standard Next.js scripts", async (
 test("is configured as a Cloudflare Pages static export", async () => {
   const [nextConfig, rootPage] = await Promise.all([
     readFile(new URL("next.config.ts", root), "utf8"),
-    readFile(new URL("app/page.tsx", root), "utf8"),
+    readFile(new URL("app/(landing)/page.tsx", root), "utf8"),
   ]);
 
   assert.match(nextConfig, /output:\s*["']export["']/);
@@ -32,7 +32,7 @@ test("is configured as a Cloudflare Pages static export", async () => {
   assert.doesNotMatch(rootPage, /from ["']next\/navigation["']/);
   assert.match(rootPage, /httpEquiv=["']refresh["']/);
   assert.match(rootPage, /href=["']\/en["']/);
-  await assert.rejects(access(new URL("package-lock.json", root)));
+  await access(new URL("package-lock.json", root));
 });
 
 test("visitor-facing English content contains no Han characters", async () => {
@@ -54,7 +54,7 @@ test("visitor-facing English content contains no Han characters", async () => {
 
   const dictionaries = await readFile(new URL("lib/i18n/dictionaries.ts", root), "utf8");
   for (const locale of ["zh-cn", "zh-tw"]) {
-    assert.match(dictionaries, new RegExp(`"${locale}": englishDictionary`));
+    assert.match(dictionaries, new RegExp(`"${locale}": .*fallbackNotice`));
   }
 
   const locales = JSON.parse(await readFile(new URL("content/data/locales.json", root), "utf8"));

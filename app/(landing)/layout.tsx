@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import "./globals.css";
+import "../globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://fieldsofmistria.blog"),
   title: "Fields of Mistria Wiki — Guides, Farming, Romance",
   description:
-    "Complete Fields of Mistria Wiki with farming guides, romance characters, quests, items, skills, crafting, mining and beginner tips for every player.",
+    "Plan your first farm, meet villagers and find guides to relationships, gameplay and the 1.0 release of Fields of Mistria.",
   keywords:
     "Fields of Mistria, Wiki, farming guide, romance, NPC Studio, Steam RPG",
 };

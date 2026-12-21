@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Ryis",
+    "season": "Spring",
+    "day": 4,
+    "gift": "Wood",
+    "loved": "Hard Wood",
+    "hated": "Pond Skater",
+    "translations": {
+      "ja": {
+        "name": "ライス",
+        "gift": "木材",
+        "loved": "堅木",
+        "hated": "アメンボ"
+      },
+      "ru": {
+        "name": "Райс",
+        "gift": "Древесина",
+        "loved": "Твёрдая древесина",
+        "hated": "Водомерка"
+      },
+      "fr": {
+        "name": "Ryis",
+        "gift": "Bois",
+        "loved": "Bois dur",
+        "hated": "Gerris"
+      }
+    }
+  },
+  {
+    "name": "March",
+    "season": "Spring",
+    "day": 16,
+    "gift": "Copper Ore",
+    "loved": "Gold Ingot",
+    "hated": "Redhead Worm",
+    "translations": {
+      "ja": {
+        "name": "マーチ",
+        "gift": "銅鉱石",
+        "loved": "金のインゴット",
+        "hated": "赤い頭のミミズ"
+      },
+      "ru": {
+        "name": "Марч",
+        "gift": "Медная руда",
+        "loved": "Золотой слиток",
+        "hated": "Красноголовый червь"
+      },
+      "fr": {
+        "name": "March",
+        "gift": "Minerai de cuivre",
+        "loved": "Lingot d’or",
+        "hated": "Ver à tête rouge"
+      }
+    }
+  },
+  {
+    "name": "Balor",
+    "season": "Summer",
+    "day": 10,
+    "gift": "Ruby",
+    "loved": "Perfect Ruby",
+    "hated": "Ant",
+    "translations": {
+      "ja": {
+        "name": "バロール",
+        "gift": "ルビー",
+        "loved": "完璧なルビー",
+        "hated": "アリ"
+      },
+      "ru": {
+        "name": "Балор",
+        "gift": "Рубин",
+        "loved": "Идеальный рубин",
+        "hated": "Муравей"
+      },
+      "fr": {
+        "name": "Balor",
+        "gift": "Rubis",
+        "loved": "Rubis parfait",
+        "hated": "Fourmi"
+      }
+    }
+  },
+  {
+    "name": "Celine",
+    "season": "Summer",
+    "day": 14,
+    "gift": "Hydrangea",
+    "loved": "Rose",
+    "hated": "Caterpillar",
+    "translations": {
+      "ja": {
+        "name": "セリーヌ",
+        "gift": "アジサイ",
+        "loved": "バラ",
+        "hated": "イモムシ"
+      },
+      "ru": {
+        "name": "Селин",
+        "gift": "Гортензия",
+        "loved": "Роза",
+        "hated": "Гусеница"
+      },
+      "fr": {
+        "name": "Celine",
+        "gift": "Hortensia",
+        "loved": "Rose",
+        "hated": "Chenille"
+      }
+    }
+  },
+  {
+    "name": "Eiland",
+    "season": "Summer",
+    "day": 20,
+    "gift": "Chocolate",
+    "loved": "Pumpkin Pie",
+    "hated": "Frog",
+    "translations": {
+      "ja": {
+        "name": "エイランド",
+        "gift": "チョコレート",
+        "loved": "かぼちゃパイ",
+        "hated": "カエル"
+      },
+      "ru": {
+        "name": "Эйланд",
+        "gift": "Шоколад",
+        "loved": "Тыквенный пирог",
+        "hated": "Лягушка"
+      },
+      "fr": {
+        "name": "Eiland",
+        "gift": "Chocolat",
+        "loved": "Tarte à la citrouille",
+        "hated": "Grenouille"
+      }
+    }
+  },
+  {
+    "name": "Valen",
+    "season": "Fall",
+    "day": 1,
+    "gift": "Garlic",
+    "loved": "Beet",
+    "hated": "Red Toadstool",
+    "translations": {
+      "ja": {
+        "name": "ヴァレン",
+        "gift": "ニンニク",
+        "loved": "ビーツ",
+        "hated": "赤い毒キノコ"
+      },
+      "ru": {
+        "name": "Вален",
+        "gift": "Чеснок",
+        "loved": "Свёкла",
+        "hated": "Красный мухомор"
+      },
+      "fr": {
+        "name": "Valen",
+        "gift": "Ail",
+        "loved": "Betterave",
+        "hated": "Champignon vénéneux rouge"
+      }
+    }
+  },
+  {
+    "name": "Reina",
+    "season": "Fall",
+    "day": 12,
+    "gift": "Cheese",
+    "loved": "Ice Cream Sundae",
+    "hated": "Tunnel Millipede",
+    "translations": {
+      "ja": {
+        "name": "レイナ",
+        "gift": "チーズ",
+        "loved": "アイスサンデー",
+        "hated": "洞窟のヤスデ"
+      },
+      "ru": {
+        "name": "Рейна",
+        "gift": "Сыр",
+        "loved": "Мороженое с сиропом",
+        "hated": "Тоннельная многоножка"
+      },
+      "fr": {
+        "name": "Reina",
+        "gift": "Fromage",
+        "loved": "Coupe glacée",
+        "hated": "Mille-pattes des tunnels"
+      }
+    }
+  },
+  {
+    "name": "Juniper",
+    "season": "Fall",
+    "day": 26,
+    "gift": "Fog Orchid",
+    "loved": "Pizza",
+    "hated": "Sod",
+    "translations": {
+      "ja": {
+        "name": "ジュニパー",
+        "gift": "霧のラン",
+        "loved": "ピザ",
+        "hated": "芝生"
+      },
+      "ru": {
+        "name": "Джунипер",
+        "gift": "Туманная орхидея",
+        "loved": "Пицца",
+        "hated": "Дёрн"
+      },
+      "fr": {
+        "name": "Juniper",
+        "gift": "Orchidée des brumes",
+        "loved": "Pizza",
+        "hated": "Motte de gazon"
+      }
+    }
+  },
+  {
+    "name": "Hayden",
+    "season": "Winter",
+    "day": 8,
+    "gift": "Egg",
+    "loved": "Golden Egg",
+    "hated": "Sushi Platter",
+    "translations": {
+      "ja": {
+        "name": "ヘイデン",
+        "gift": "卵",
+        "loved": "金の卵",
+        "hated": "寿司盛り合わせ"
+      },
+      "ru": {
+        "name": "Хейден",
+        "gift": "Яйцо",
+        "loved": "Золотое яйцо",
+        "hated": "Ассорти суши"
+      },
+      "fr": {
+        "name": "Hayden",
+        "gift": "Œuf",
+        "loved": "Œuf doré",
+        "hated": "Plateau de sushis"
+      }
+    }
+  },
+  {
+    "name": "Adeline",
+    "season": "Winter",
+    "day": 18,
+    "gift": "Tulip",
+    "loved": "Coffee",
+    "hated": "Morel Mushroom",
+    "translations": {
+      "ja": {
+        "name": "アデライン",
+        "gift": "チューリップ",
+        "loved": "コーヒー",
+        "hated": "アミガサタケ"
+      },
+      "ru": {
+        "name": "Аделина",
+        "gift": "Тюльпан",
+        "loved": "Кофе",
+        "hated": "Сморчок"
+      },
+      "fr": {
+        "name": "Adeline",
+        "gift": "Tulipe",
+        "loved": "Café",
+        "hated": "Morille"
+      }
+    }
+  }
+]

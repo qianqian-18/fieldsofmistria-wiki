@@ -1,11 +1,25 @@
-import { locales, type Locale } from "@/lib/i18n/config";
+import { language } from "./i18n/ui";
 
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://fieldsofmistria.blog";
 
 export function absoluteUrl(pathname: string) {
   return new URL(pathname, siteUrl).toString();
 }
 
-export function languageAlternates(pathWithoutLocale: string) {
-  return Object.fromEntries(locales.map((locale) => [locale, absoluteUrl(`/${locale}${pathWithoutLocale}`)])) as Record<Locale, string>;
+
+// Legal documents still share their English edition.
+export function englishUrl(suffix = "") {
+  return absoluteUrl("/en" + suffix + "/");
+}
+export function pageMetadata(title: string, suffix: string) {
+  return { title: title + " | Fields of Mistria Wiki", alternates: { canonical: englishUrl(suffix) } };
+}
+
+export const editions = ["en","ja","fr","ru"];
+export function alternates(locale: string, suffix = "") {
+  const link = (code:string) => absoluteUrl("/" + code + suffix + "/");
+  return {
+    canonical: link(language(locale)),
+    languages: Object.fromEntries(editions.map(code => [code, link(code)]))
+  };
 }

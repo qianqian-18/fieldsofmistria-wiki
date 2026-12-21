@@ -1,27 +1,51 @@
 {
   "home": {
     "meta": {
-      "title": "Fields of Mistria Wiki — Guides, Farming, Romance",
+      "title": "Fields of Mistria Wiki \u2014 Guides, Farming, Romance",
       "description": "Complete Fields of Mistria Wiki covering farming guides, romance characters, quests, skills, items, mining, crafting and beginner tips."
     },
     "hero": {
       "eyebrow": "Fan-Made Community Wiki",
       "title": "Fields of Mistria",
       "description": "Fields of Mistria is a cozy farming life simulation RPG where players restore a magical village, grow farms, explore mines, build friendships and discover romance.",
-      "stats": ["Launched Aug 2024", "Full Release Aug 2026", "70 Steam Achievements", "21K+ Reviews", "10 Romance Hearts"],
+      "stats": [
+        "Full release \u00b7 August 2026",
+        "Windows & Mac",
+        "Steam Deck compatible"
+      ],
       "primaryCta": "Start Beginner Guide",
       "secondaryCta": "Meet Villagers",
-      "tertiaryCta": "Check Item Database",
+      "tertiaryCta": "Browse All Guides",
       "videoLabel": "Official media"
     },
     "start": {
       "eyebrow": "Start Here",
       "title": "Your Fields of Mistria Journey",
       "cards": [
-        {"number": "1", "title": "Beginner Guide", "description": "A complete introduction for new players, covering first-day planning, money-making methods, tool upgrades, and the game's core systems."},
-        {"number": "2", "title": "Farming & Resource Guide", "description": "Learn how to establish your early farm, choose profitable crops, gather materials, explore the mines, and earn money efficiently."},
-        {"number": "3", "title": "Villagers & Romance Guide", "description": "Understand villager preferences, plan gifts, build friendships, and discover romance events."},
-        {"number": "4", "title": "Skills & Progression", "description": "Explore skill upgrades, town development, quests, and later-game progression in detail."}
+        {
+          "number": "1",
+          "title": "First day",
+          "slug": "beginner-guide",
+          "description": "Plan a small plot and your first trip into town."
+        },
+        {
+          "number": "2",
+          "title": "Farm & explore",
+          "slug": "fields-of-mistria-gameplay",
+          "description": "Choose between fishing, mining and town requests."
+        },
+        {
+          "number": "3",
+          "title": "Relationships",
+          "slug": "fields-of-mistria-romance",
+          "description": "Learn about gifts, dating and marriage."
+        },
+        {
+          "number": "4",
+          "title": "Version 1.0",
+          "slug": "fields-of-mistria-release-date",
+          "description": "Check what changed for returning players."
+        }
       ]
     },
     "aboutGame": {
@@ -31,26 +55,31 @@
         "The game combines farming, exploration, crafting, mining, friendship and romance systems with charming pixel-art visuals inspired by classic farming RPGs."
       ],
       "stats": [
-        {"label": "Developer", "value": "NPC Studio"},
-        {"label": "Platform", "value": "Steam PC"},
-        {"label": "Genre", "value": "Farming Life Sim RPG"},
-        {"label": "Reviews", "value": "21K+ Positive Reviews"},
-        {"label": "Achievements", "value": "70 Steam Achievements"},
-        {"label": "Romance System", "value": "10 Heart Events"},
-        {"label": "Full Release", "value": "August 2026"}
+        {
+          "label": "Developer",
+          "value": "NPC Studio"
+        },
+        {
+          "label": "Genre",
+          "value": "Farming Life Sim RPG"
+        },
+        {
+          "label": "Full Release",
+          "value": "August 2026"
+        }
       ],
       "cta": "Explore All Guides"
     },
     "finalCta": {
       "title": "Ready to Master Fields of Mistria?",
-      "description": "From your first farm day to rebuilding the entire village, our community wiki helps you discover every secret, item, character and progression path.",
+      "description": "Start with a simple plan for your first day in town.",
       "primary": "Read the Beginner Guide",
       "secondary": "Play on Steam"
     }
   },
   "footer": {
     "aboutTitle": "Fields of Mistria Wiki",
-    "about": "Fields of Mistria Wiki is an independent fan-made guide website. It covers farming strategies, villagers, romance routes, quests, items, skills and progression guides. The site is created for players looking for complete game information.",
+    "about": "Independent guides to farm life, villagers and town restoration in Fields of Mistria.",
     "description": "Cozy farming life RPG with magic, romance, exploration and village restoration.",
     "playGame": "Play Fields of Mistria",
     "officialDiscord": "Community Discord",
@@ -60,9 +89,8 @@
     "termsOfService": "Terms of Service"
   },
   "metadata": {
-    "title": "Fields of Mistria Wiki — Guides, Farming, Romance",
+    "title": "Fields of Mistria Wiki \u2014 Guides, Farming, Romance",
     "description": "Complete Fields of Mistria Wiki with farming guides, romance characters, quests, items, skills, crafting, mining and beginner tips for every player.",
     "keywords": "Fields of Mistria, Wiki, farming guide, romance, NPC Studio, Steam RPG"
-  },
-  "sidebarCodes": ["None available", "None available"]
+  }
 }
