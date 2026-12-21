@@ -32,7 +32,7 @@ test("is configured as a Cloudflare Pages static export", async () => {
   assert.doesNotMatch(rootPage, /from ["']next\/navigation["']/);
   assert.match(rootPage, /httpEquiv=["']refresh["']/);
   assert.match(rootPage, /href=["']\/en["']/);
-  await access(new URL("package-lock.json", root));
+  await assert.rejects(access(new URL("package-lock.json", root)));
 });
 
 test("visitor-facing English content contains no Han characters", async () => {
