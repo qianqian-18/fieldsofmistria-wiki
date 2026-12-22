@@ -15,7 +15,7 @@ test("uses the Fields of Mistria identity and standard Next.js scripts", async (
   assert.doesNotMatch(layout, /Starter Project/);
   assert.doesNotMatch(page, /_sites-preview|codex-preview/);
   assert.match(packageJson, /"dev": "next dev --webpack"/);
-  assert.match(packageJson, /"build": "next build --webpack"/);
+  assert.match(packageJson, /"build:next": "next build --webpack"/);
   assert.doesNotMatch(packageJson, /react-loading-skeleton/);
   assert.doesNotMatch(packageJson, /vinext|wrangler|drizzle-orm|@cloudflare\/vite-plugin/);
   await assert.rejects(access(new URL("app/_sites-preview", root)));
